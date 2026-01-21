@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" width="320" height="80">
+  <!-- Film strip / reel representation -->
+  <rect x="5" y="8" width="24" height="24" rx="3" fill="#1a1a2e"/>
+  <rect x="8" y="11" width="4" height="4" rx="1" fill="#e94560"/>
+  <rect x="15" y="11" width="4" height="4" rx="1" fill="#e94560"/>
+  <rect x="22" y="11" width="4" height="4" rx="1" fill="#e94560"/>
+  <rect x="8" y="25" width="4" height="4" rx="1" fill="#e94560"/>
+  <rect x="15" y="25" width="4" height="4" rx="1" fill="#e94560"/>
+  <rect x="22" y="25" width="4" height="4" rx="1" fill="#e94560"/>
+  <!-- Play triangle -->
+  <polygon points="13,17 13,23 19,20" fill="#fff"/>
+
+  <!-- Pipe/arrow indicating flow -->
+  <path d="M32 20 L42 20" stroke="#e94560" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="44,20 40,16 40,24" fill="#e94560"/>
+
+  <!-- Output: vertical short clip (9:16 aspect) -->
+  <rect x="48" y="6" width="16" height="28" rx="2" fill="#1a1a2e"/>
+  <rect x="51" y="9" width="10" height="18" rx="1" fill="#16213e"/>
+  <polygon points="54,15 54,21 59,18" fill="#e94560"/>
+
+  <!-- Text -->
+  <text x="70" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1a1a2e">reelpipe</text>
+</svg>
